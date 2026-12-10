@@ -108,3 +108,9 @@ img{max-width:100%}.product-cover.has-image{background:transparent}.cover-image{
  .shelf-controls button:first-child{transform:translateX(-25%)}
  .shelf-controls button:last-child{transform:translateX(25%)}
 }
+
+/* As setas ficam sobre as capas em telas com espaço lateral. */
+.shelf-controls{z-index:4}
+@media(max-width:600px){
+ .shelf-frame .shelf-controls{display:none}
+}

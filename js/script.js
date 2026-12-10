@@ -29,9 +29,13 @@ function scrollShelf(direction) {
   const first = list.children[0];
   const second = list.children[1];
   if (!first || !second) return;
-  const step = second.offsetLeft - first.offsetLeft;
+  const step = second.getBoundingClientRect().left - first.getBoundingClientRect().left;
   const visible = Math.max(1, Math.round(list.clientWidth / step));
-  list.scrollBy({left: direction * visible * step});
+  const current = Math.round(list.scrollLeft / step);
+  const limit = list.scrollWidth - list.clientWidth;
+  const target = Math.min(limit, Math.max(0, (current + direction * visible) * step));
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  list.scrollTo({left: target, behavior: reduceMotion ? "instant" : "smooth"});
 }
 
 previous.addEventListener("click", () => scrollShelf(-1));

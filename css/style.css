@@ -114,3 +114,6 @@ img{max-width:100%}.product-cover.has-image{background:transparent}.cover-image{
 @media(max-width:600px){
  .shelf-frame .shelf-controls{display:none}
 }
+
+/* No computador, o encaixe dos cards não disputa com a animação das setas. */
+@media(min-width:601px){.catalog .products{scroll-snap-type:none}}

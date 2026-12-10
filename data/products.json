@@ -14,97 +14,125 @@
       "meia-noite"
     ],
     "audience": "Para crianças que gostam de histórias ilustradas e para famílias e educadores que procuram uma leitura compartilhada.",
-    "benefits": "As ilustrações convidam a observar detalhes, imaginar o que acontece a seguir e conversar sobre a história."
+    "benefits": "As ilustrações convidam a observar detalhes, imaginar o que acontece a seguir e conversar sobre a história.",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "a-bailarina-que-aprendeu-a-nao-desistir",
     "name": "A Bailarina que Aprendeu a Não Desistir",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/a-bailarina-que-aprendeu-a-nao-desistir.webp"
+    "cover": "assets/products/a-bailarina-que-aprendeu-a-nao-desistir.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "a-mala-das-muitas-cores",
     "name": "A Mala das Muitas Cores",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/a-mala-das-muitas-cores.webp"
+    "cover": "assets/products/a-mala-das-muitas-cores.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "a-princesa-e-o-jardim-adormecido",
     "name": "A Princesa e o Jardim Adormecido",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/a-princesa-e-o-jardim-adormecido.webp"
+    "cover": "assets/products/a-princesa-e-o-jardim-adormecido.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "alice-e-os-pequenos-vizinhos",
     "name": "Alice e os Pequenos Vizinhos",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/alice-e-os-pequenos-vizinhos.webp"
+    "cover": "assets/products/alice-e-os-pequenos-vizinhos.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "amizade-em-cada-sinal",
     "name": "Amizade em Cada Sinal",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/amizade-em-cada-sinal.webp"
+    "cover": "assets/products/amizade-em-cada-sinal.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "clara-e-a-fada-das-portas-secretas",
     "name": "Clara e a Fada das Portas Secretas",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/clara-e-a-fada-das-portas-secretas.webp"
+    "cover": "assets/products/clara-e-a-fada-das-portas-secretas.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "eu-consigo-tentar",
     "name": "Eu Consigo Tentar",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/eu-consigo-tentar.webp"
+    "cover": "assets/products/eu-consigo-tentar.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "o-album-de-muitas-maos",
     "name": "O Álbum de Muitas Mãos",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/o-album-de-muitas-maos.webp"
+    "cover": "assets/products/o-album-de-muitas-maos.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "o-cavaleiro-que-guardou-a-espada",
     "name": "O Cavaleiro que Guardou a Espada",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/o-cavaleiro-que-guardou-a-espada.webp"
+    "cover": "assets/products/o-cavaleiro-que-guardou-a-espada.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "pequenas-atitudes-grandes-mudancas",
     "name": "Pequenas Atitudes, Grandes Mudanças",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/pequenas-atitudes-grandes-mudancas.webp"
+    "cover": "assets/products/pequenas-atitudes-grandes-mudancas.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "raizes-que-contam-historias",
     "name": "Raízes que Contam Histórias",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/raizes-que-contam-historias.webp"
+    "cover": "assets/products/raizes-que-contam-historias.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "tobias-e-a-noite-em-que-a-lua-caiu-no-lago",
     "name": "Tobias e a Noite em que a Lua Caiu no Lago",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/tobias-e-a-noite-em-que-a-lua-caiu-no-lago.webp"
+    "cover": "assets/products/tobias-e-a-noite-em-que-a-lua-caiu-no-lago.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   },
   {
     "slug": "um-lugar-para-todos",
     "name": "Um Lugar para Todos",
     "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
     "price": 4.9,
-    "cover": "assets/products/um-lugar-para-todos.webp"
+    "cover": "assets/products/um-lugar-para-todos.webp",
+    "category": "Histórias",
+    "lastPageActivity": true
   }
 ]

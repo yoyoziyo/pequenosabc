@@ -3,7 +3,32 @@ const input = document.querySelector("#search");
 const empty = document.querySelector("#empty");
 const count = document.querySelector("#result-count");
 const clearButton = document.querySelector("#clear-search");
+const shelfHeading = document.querySelector("#stories-heading");
+const controls = document.querySelector(".shelf-controls");
+const previous = controls.querySelector('[data-shelf="previous"]');
+const next = controls.querySelector('[data-shelf="next"]');
 let products = [];
+
+function updateControls() {
+  const remaining = list.scrollWidth - list.clientWidth;
+  controls.hidden = remaining <= 1;
+  previous.disabled = list.scrollLeft <= 1;
+  next.disabled = list.scrollLeft >= remaining - 1;
+}
+
+function scrollShelf(direction) {
+  const first = list.children[0];
+  const second = list.children[1];
+  if (!first || !second) return;
+  const step = second.offsetLeft - first.offsetLeft;
+  const visible = Math.max(1, Math.round(list.clientWidth / step));
+  list.scrollBy({left: direction * visible * step});
+}
+
+previous.addEventListener("click", () => scrollShelf(-1));
+next.addEventListener("click", () => scrollShelf(1));
+list.addEventListener("scroll", updateControls, {passive: true});
+window.addEventListener("resize", updateControls);
 
 const money = value => value.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 const icon = id => `<svg aria-hidden="true"><use href="assets/icons.svg#${id}"/></svg>`;
@@ -37,6 +62,9 @@ function render(items) {
   list.classList.remove("products-loading");
   list.setAttribute("aria-busy", "false");
   list.innerHTML = items.map(card).join("");
+  list.scrollLeft = 0;
+  shelfHeading.hidden = items.length === 0;
+  updateControls();
   empty.hidden = items.length > 0;
   if (!items.length) showEmpty(searching);
   count.textContent = products.length ? `${items.length} ${items.length === 1 ? "material encontrado" : "materiais encontrados"}` : "";
@@ -45,12 +73,12 @@ function render(items) {
 
 function search() {
   const query = normalize(input.value.trim());
-  render(products.filter(product => normalize([product.name, product.short, product.description, ...product.keywords].join(" ")).includes(query)));
+  render(products.filter(product => normalize([product.name, product.short, product.description, product.category, ...product.keywords].join(" ")).includes(query)));
 }
 
 fetch("data/products.json", { cache: "no-store" }).then(response => { if (!response.ok) throw new Error(); return response.json(); }).then(data => {
   products = data.map(prepare);
-  render(products);
+  search();
 }).catch(() => {
   list.classList.remove("products-loading"); list.innerHTML = ""; empty.hidden = false;
   empty.querySelector("h3").textContent = "Não foi possível carregar os materiais";

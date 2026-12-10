@@ -7,11 +7,20 @@ const shelfHeading = document.querySelector("#stories-heading");
 const controls = document.querySelector(".shelf-controls");
 const previous = controls.querySelector('[data-shelf="previous"]');
 const next = controls.querySelector('[data-shelf="next"]');
+const position = document.querySelector(".shelf-position");
 let products = [];
+
+position.addEventListener("input", () => {
+  const distance = list.scrollWidth - list.clientWidth;
+  list.scrollLeft = distance * Number(position.value) / Number(position.max);
+});
 
 function updateControls() {
   const remaining = list.scrollWidth - list.clientWidth;
   controls.hidden = remaining <= 1;
+  position.hidden = controls.hidden;
+  position.value = remaining > 0 ? Math.round(list.scrollLeft / remaining * Number(position.max)) : 0;
+  position.style.setProperty("--shelf-progress", `${Number(position.value) / 10}%`);
   previous.disabled = list.scrollLeft <= 1;
   next.disabled = list.scrollLeft >= remaining - 1;
 }

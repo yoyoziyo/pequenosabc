@@ -15,5 +15,96 @@
     ],
     "audience": "Para crianças que gostam de histórias ilustradas e para famílias e educadores que procuram uma leitura compartilhada.",
     "benefits": "As ilustrações convidam a observar detalhes, imaginar o que acontece a seguir e conversar sobre a história."
+  },
+  {
+    "slug": "a-bailarina-que-aprendeu-a-nao-desistir",
+    "name": "A Bailarina que Aprendeu a Não Desistir",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/a-bailarina-que-aprendeu-a-nao-desistir.webp"
+  },
+  {
+    "slug": "a-mala-das-muitas-cores",
+    "name": "A Mala das Muitas Cores",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/a-mala-das-muitas-cores.webp"
+  },
+  {
+    "slug": "a-princesa-e-o-jardim-adormecido",
+    "name": "A Princesa e o Jardim Adormecido",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/a-princesa-e-o-jardim-adormecido.webp"
+  },
+  {
+    "slug": "alice-e-os-pequenos-vizinhos",
+    "name": "Alice e os Pequenos Vizinhos",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/alice-e-os-pequenos-vizinhos.webp"
+  },
+  {
+    "slug": "amizade-em-cada-sinal",
+    "name": "Amizade em Cada Sinal",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/amizade-em-cada-sinal.webp"
+  },
+  {
+    "slug": "clara-e-a-fada-das-portas-secretas",
+    "name": "Clara e a Fada das Portas Secretas",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/clara-e-a-fada-das-portas-secretas.webp"
+  },
+  {
+    "slug": "eu-consigo-tentar",
+    "name": "Eu Consigo Tentar",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/eu-consigo-tentar.webp"
+  },
+  {
+    "slug": "o-album-de-muitas-maos",
+    "name": "O Álbum de Muitas Mãos",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/o-album-de-muitas-maos.webp"
+  },
+  {
+    "slug": "o-cavaleiro-que-guardou-a-espada",
+    "name": "O Cavaleiro que Guardou a Espada",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/o-cavaleiro-que-guardou-a-espada.webp"
+  },
+  {
+    "slug": "pequenas-atitudes-grandes-mudancas",
+    "name": "Pequenas Atitudes, Grandes Mudanças",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/pequenas-atitudes-grandes-mudancas.webp"
+  },
+  {
+    "slug": "raizes-que-contam-historias",
+    "name": "Raízes que Contam Histórias",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/raizes-que-contam-historias.webp"
+  },
+  {
+    "slug": "tobias-e-a-noite-em-que-a-lua-caiu-no-lago",
+    "name": "Tobias e a Noite em que a Lua Caiu no Lago",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/tobias-e-a-noite-em-que-a-lua-caiu-no-lago.webp"
+  },
+  {
+    "slug": "um-lugar-para-todos",
+    "name": "Um Lugar para Todos",
+    "description": "Livro infantil digital ilustrado em PDF, para leitura individual ou compartilhada.",
+    "price": 4.9,
+    "cover": "assets/products/um-lugar-para-todos.webp"
   }
 ]

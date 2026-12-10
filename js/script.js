@@ -60,7 +60,6 @@ fetch("data/products.json", { cache: "no-store" }).then(response => { if (!respo
 input.addEventListener("input", search);
 document.querySelector("#search-form").addEventListener("submit", event => { event.preventDefault(); search(); document.querySelector("#materiais").scrollIntoView(); });
 clearButton.addEventListener("click", () => { input.value = ""; render(products); input.focus(); });
-document.querySelector("#newsletter-form").addEventListener("submit", event => { event.preventDefault(); const button = event.currentTarget.querySelector("button"); button.textContent = "Novidades em breve"; button.disabled = true; });
 
 if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("revealed"); observer.unobserve(entry.target); } }), { threshold: .12 });

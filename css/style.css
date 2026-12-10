@@ -57,3 +57,12 @@ img{max-width:100%}.product-cover.has-image{background:transparent}.cover-image{
 @media(max-width:600px){.trust article>img{width:43px;height:43px}.trust article{min-height:76px}.step-icon,.step-icon img{width:56px;height:56px}.steps article{padding:18px}.steps h3{font-size:18px}}
 @media(hover:none){.trust article:hover,.steps article:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.trust article,.steps article{transition:none}}
+
+/* Contraste dos controles e leitura dos detalhes */
+.primary,.buy,.add{background:#d53860}
+.search button{background:#2778b8}
+.product-content details{border-top:1px solid var(--line);padding:12px 0}
+.product-content summary{cursor:pointer;font-weight:800}
+.product-content article h3{margin:24px 0 8px}
+.sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sample-grid img{display:block;width:100%;height:auto;border-radius:12px}

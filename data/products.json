@@ -25,7 +25,8 @@
     "price": 4.9,
     "cover": "assets/products/a-bailarina-que-aprendeu-a-nao-desistir.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "a-mala-das-muitas-cores",
@@ -34,7 +35,8 @@
     "price": 4.9,
     "cover": "assets/products/a-mala-das-muitas-cores.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "a-princesa-e-o-jardim-adormecido",
@@ -43,7 +45,8 @@
     "price": 4.9,
     "cover": "assets/products/a-princesa-e-o-jardim-adormecido.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "alice-e-os-pequenos-vizinhos",
@@ -52,7 +55,8 @@
     "price": 4.9,
     "cover": "assets/products/alice-e-os-pequenos-vizinhos.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "amizade-em-cada-sinal",
@@ -61,7 +65,8 @@
     "price": 4.9,
     "cover": "assets/products/amizade-em-cada-sinal.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "clara-e-a-fada-das-portas-secretas",
@@ -70,7 +75,8 @@
     "price": 4.9,
     "cover": "assets/products/clara-e-a-fada-das-portas-secretas.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "eu-consigo-tentar",
@@ -79,7 +85,8 @@
     "price": 4.9,
     "cover": "assets/products/eu-consigo-tentar.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "o-album-de-muitas-maos",
@@ -88,7 +95,8 @@
     "price": 4.9,
     "cover": "assets/products/o-album-de-muitas-maos.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "o-cavaleiro-que-guardou-a-espada",
@@ -97,7 +105,8 @@
     "price": 4.9,
     "cover": "assets/products/o-cavaleiro-que-guardou-a-espada.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "pequenas-atitudes-grandes-mudancas",
@@ -106,7 +115,8 @@
     "price": 4.9,
     "cover": "assets/products/pequenas-atitudes-grandes-mudancas.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "raizes-que-contam-historias",
@@ -115,7 +125,8 @@
     "price": 4.9,
     "cover": "assets/products/raizes-que-contam-historias.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "tobias-e-a-noite-em-que-a-lua-caiu-no-lago",
@@ -124,7 +135,8 @@
     "price": 4.9,
     "cover": "assets/products/tobias-e-a-noite-em-que-a-lua-caiu-no-lago.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   },
   {
     "slug": "um-lugar-para-todos",
@@ -133,6 +145,7 @@
     "price": 4.9,
     "cover": "assets/products/um-lugar-para-todos.webp",
     "category": "Histórias",
-    "lastPageActivity": true
+    "lastPageActivity": true,
+    "badge": "Novo"
   }
 ]
